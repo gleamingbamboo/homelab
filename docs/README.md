@@ -5,8 +5,8 @@ Overview
 
 This is the main GitHub Pages repository that hosts the live website.
 
-👉 Visit the live site: https://yourusername.github.io
-👉 See project-specific documentation: ../project-repo/README.md
+👉 Visit the live site: https://gleamingbamboo.github.io
+👉 See project-specific documentation: ../homelab/README.md
 
 Structure
 index.html — Main landing page
